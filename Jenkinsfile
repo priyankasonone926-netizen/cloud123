@@ -11,7 +11,7 @@ pipeline
             }
         }
         stage("start")
-        {
+        {dfgfhcdg
             steps
             {
                 sh "sudo service httpd start"
